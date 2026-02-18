@@ -9,10 +9,10 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Plus Jakarta Sans', sans-serif;
     }
     /* Custom scrollbar for a more aesthetic feel */
     ::-webkit-scrollbar {
@@ -22,11 +22,11 @@
       background: #f1f1f1;
     }
     ::-webkit-scrollbar-thumb {
-      background: #f59e0b; /* amber-500 */
+      background: #4f46e5; /* indigo-600 */
       border-radius: 10px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #d97706; /* amber-600 */
+      background: #4338ca; /* indigo-700 */
     }
   </style>
 <script type="importmap">
@@ -43,5 +43,13 @@
 </head>
 <body>
   <div id="root"></div>
+  
+  <!-- 
+    [CORRECTION] The script tag below is essential for Vite builds. 
+    It loads the main entry point of the React application (`index.tsx`).
+    Without this, the browser only renders the static HTML, leaving the 
+    <div id="root"></div> empty and resulting in a blank page.
+  -->
+  <script type="module" src="/index.tsx"></script>
 </body>
 </html>

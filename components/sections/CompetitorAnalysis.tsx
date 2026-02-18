@@ -128,9 +128,9 @@ const CompetitorAnalysis: React.FC = () => {
             <thead className="bg-gray-50">
               <tr>
                 <th className="px-6 py-3 text-left text-xs font-bold text-gray-600 uppercase tracking-wider w-1/4">Dimension</th>
-                <th className="px-6 py-3 text-left text-xs font-bold text-amber-600 uppercase tracking-wider">Smylo</th>
-                <th className="px-6 py-3 text-left text-xs font-bold text-amber-600 uppercase tracking-wider">Purina (Cat Food Hub)</th>
-                <th className="px-6 py-3 text-left text-xs font-bold text-amber-600 uppercase tracking-wider">Royal Canin</th>
+                <th className="px-6 py-3 text-left text-xs font-bold text-indigo-600 uppercase tracking-wider">Smylo</th>
+                <th className="px-6 py-3 text-left text-xs font-bold text-indigo-600 uppercase tracking-wider">Purina (Cat Food Hub)</th>
+                <th className="px-6 py-3 text-left text-xs font-bold text-indigo-600 uppercase tracking-wider">Royal Canin</th>
               </tr>
             </thead>
             <tbody className="bg-white divide-y divide-gray-200">

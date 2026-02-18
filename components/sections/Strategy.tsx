@@ -169,17 +169,17 @@ const Strategy: React.FC = () => {
 
                 <Card title="8) 90-Day Execution Plan (High Impact)" icon={CalendarDays}>
                     <div className="grid md:grid-cols-3 gap-6 text-center">
-                        <div className="p-4 bg-amber-50 rounded-lg border border-amber-200">
-                            <h4 className="font-bold text-amber-800">Month 1 (Foundation)</h4>
-                            <p className="text-sm text-amber-700">Technical fixes, create High Protein & Indoor Cats pillars, upgrade PDPs.</p>
+                        <div className="p-4 bg-indigo-50 rounded-lg border border-indigo-200">
+                            <h4 className="font-bold text-indigo-800">Month 1 (Foundation)</h4>
+                            <p className="text-sm text-indigo-700">Technical fixes, create High Protein & Indoor Cats pillars, upgrade PDPs.</p>
                         </div>
-                        <div className="p-4 bg-amber-50 rounded-lg border border-amber-200">
-                            <h4 className="font-bold text-amber-800">Month 2 (Trust Building)</h4>
-                            <p className="text-sm text-amber-700">Add Vet, Wet, & Kitten pillars. Publish 8-10 supporting blogs.</p>
+                        <div className="p-4 bg-indigo-50 rounded-lg border border-indigo-200">
+                            <h4 className="font-bold text-indigo-800">Month 2 (Trust Building)</h4>
+                            <p className="text-sm text-indigo-700">Add Vet, Wet, & Kitten pillars. Publish 8-10 supporting blogs.</p>
                         </div>
-                        <div className="p-4 bg-amber-50 rounded-lg border border-amber-200">
-                            <h4 className="font-bold text-amber-800">Month 3 (Authority)</h4>
-                            <p className="text-sm text-amber-700">Launch link-building, add Review/FAQ hubs, refresh pillars.</p>
+                        <div className="p-4 bg-indigo-50 rounded-lg border border-indigo-200">
+                            <h4 className="font-bold text-indigo-800">Month 3 (Authority)</h4>
+                            <p className="text-sm text-indigo-700">Launch link-building, add Review/FAQ hubs, refresh pillars.</p>
                         </div>
                     </div>
                 </Card>
@@ -245,7 +245,7 @@ const Strategy: React.FC = () => {
                         <p className="text-sm text-gray-700"><strong className="font-semibold">Channels:</strong> Retargeting Ads, Offer-led Ads, Optimized PDP.</p>
                     </div>
                     <div className="space-y-2">
-                        <h4 className="font-bold text-lg flex items-center"><Repeat className="h-5 w-5 mr-2 text-amber-500" /> Retention</h4>
+                        <h4 className="font-bold text-lg flex items-center"><Repeat className="h-5 w-5 mr-2 text-indigo-500" /> Retention</h4>
                         <p className="text-sm text-gray-500 italic">“Should I stick with it?”</p>
                         <p className="text-sm text-gray-700"><strong className="font-semibold">Goal:</strong> Increase repeat purchases and referrals.</p>
                         <p className="text-sm text-gray-700"><strong className="font-semibold">Channels:</strong> WhatsApp Reminders, Subscriptions, Community.</p>
@@ -256,10 +256,10 @@ const Strategy: React.FC = () => {
             <div className="grid lg:grid-cols-2 gap-8">
                 <Card title="AIDA Framework" icon={Lightbulb}>
                      <div className="space-y-4">
-                        <div><strong className="text-lg font-bold text-amber-600">A</strong><span className="font-semibold"> - Attention:</span> "50% more protein for cats", "Real meat-first (not fillers)".</div>
-                        <div><strong className="text-lg font-bold text-amber-600">I</strong><span className="font-semibold"> - Interest:</span> "Supports energy & vitality", "Simple ingredient transparency".</div>
-                        <div><strong className="text-lg font-bold text-amber-600">D</strong><span className="font-semibold"> - Desire:</span> "Pet parent stories", "Before/after transformations", "WhatsApp support".</div>
-                        <div><strong className="text-lg font-bold text-amber-600">A</strong><span className="font-semibold"> - Action:</span> "Try starter pack", "Subscribe for monthly delivery".</div>
+                        <div><strong className="text-lg font-bold text-indigo-600">A</strong><span className="font-semibold"> - Attention:</span> "50% more protein for cats", "Real meat-first (not fillers)".</div>
+                        <div><strong className="text-lg font-bold text-indigo-600">I</strong><span className="font-semibold"> - Interest:</span> "Supports energy & vitality", "Simple ingredient transparency".</div>
+                        <div><strong className="text-lg font-bold text-indigo-600">D</strong><span className="font-semibold"> - Desire:</span> "Pet parent stories", "Before/after transformations", "WhatsApp support".</div>
+                        <div><strong className="text-lg font-bold text-indigo-600">A</strong><span className="font-semibold"> - Action:</span> "Try starter pack", "Subscribe for monthly delivery".</div>
                     </div>
                 </Card>
                  <Card title="Channel Communication Mapping" icon={MessageSquare}>
@@ -529,24 +529,30 @@ const Strategy: React.FC = () => {
         </p>
       </div>
 
-      <div className="flex justify-center flex-wrap gap-2 mb-8">
-        {strategyPillars.map((pillar) => {
-          const Icon = pillar.icon;
-          return (
-            <button
-              key={pillar.id}
-              onClick={() => setActivePillar(pillar.id)}
-              className={`flex items-center space-x-2 px-6 py-3 font-semibold rounded-full transition-all duration-300
-                ${activePillar === pillar.id ? 'bg-amber-500 text-white shadow-lg' : 'bg-gray-200 text-gray-700 hover:bg-gray-300'}`}
-            >
-              <Icon className="h-5 w-5" />
-              <span>{pillar.label}</span>
-            </button>
-          )
-        })}
+      <div className="border-b border-gray-200 mb-8">
+        <nav className="-mb-px flex justify-center space-x-6" aria-label="Strategy Pillars">
+            {strategyPillars.map((pillar) => {
+                const Icon = pillar.icon;
+                const isActive = activePillar === pillar.id;
+                return (
+                    <button
+                      key={pillar.id}
+                      onClick={() => setActivePillar(pillar.id)}
+                      className={`flex items-center space-x-2 whitespace-nowrap py-3 px-1 border-b-2 font-semibold text-base transition-colors duration-200 focus:outline-none ${
+                          isActive
+                            ? 'border-indigo-500 text-indigo-600'
+                            : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'
+                        }`}
+                    >
+                        <Icon className={`h-5 w-5 ${isActive ? 'text-indigo-500' : 'text-gray-400'}`} />
+                        <span>{pillar.label}</span>
+                    </button>
+                )
+            })}
+        </nav>
       </div>
 
-      <div>{renderPillarContent()}</div>
+      <div className="mt-8">{renderPillarContent()}</div>
     </section>
   );
 };

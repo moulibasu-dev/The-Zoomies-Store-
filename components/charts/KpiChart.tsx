@@ -30,10 +30,10 @@ const KpiChart: React.FC<KpiChartProps> = ({ data }) => {
           <YAxis />
           <Tooltip 
             formatter={(value) => new Intl.NumberFormat('en-IN').format(value as number)}
-            cursor={{fill: 'rgba(245, 158, 11, 0.1)'}} 
+            cursor={{fill: 'rgba(79, 70, 229, 0.1)'}} 
            />
           <Legend />
-          <Bar dataKey="Target" fill="#f59e0b" />
+          <Bar dataKey="Target" fill="#4f46e5" />
         </BarChart>
       </ResponsiveContainer>
     </div>

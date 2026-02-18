@@ -20,13 +20,13 @@ const Objectives: React.FC = () => {
           <Card key={obj.id} className="transform hover:-translate-y-1 transition-transform">
             <div className="grid md:grid-cols-12 gap-6">
               <div className="md:col-span-1 flex justify-center md:justify-start items-start pt-1">
-                 <div className="bg-amber-100 text-amber-600 font-bold text-xl rounded-full h-12 w-12 flex items-center justify-center">
+                 <div className="bg-indigo-100 text-indigo-600 font-bold text-xl rounded-full h-12 w-12 flex items-center justify-center">
                     {obj.id}
                  </div>
               </div>
               <div className="md:col-span-11">
                 <h3 className="text-2xl font-bold text-gray-800 mb-2">{obj.title}</h3>
-                <p className="font-semibold text-amber-700 bg-amber-50 p-3 rounded-md mb-4">{obj.goal}</p>
+                <p className="font-semibold text-indigo-700 bg-indigo-50 p-3 rounded-md mb-4">{obj.goal}</p>
                 <p className="text-gray-600 mb-6">{obj.importance}</p>
                 
                 <div className="grid md:grid-cols-2 gap-6">

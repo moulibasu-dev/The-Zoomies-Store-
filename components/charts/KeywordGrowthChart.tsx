@@ -26,10 +26,10 @@ const KeywordGrowthChart: React.FC<KeywordGrowthChartProps> = ({ data }) => {
           <YAxis dataKey="name" type="category" width={150} fontSize={12} />
           <Tooltip 
             formatter={(value) => `${new Intl.NumberFormat('en-IN').format(value as number)} searches/month`}
-            cursor={{fill: 'rgba(245, 158, 11, 0.1)'}} 
+            cursor={{fill: 'rgba(79, 70, 229, 0.1)'}} 
           />
           <Legend />
-          <Bar dataKey="volume" name="Monthly Search Volume" fill="#f59e0b" />
+          <Bar dataKey="volume" name="Monthly Search Volume" fill="#4f46e5" />
         </BarChart>
       </ResponsiveContainer>
     </div>
